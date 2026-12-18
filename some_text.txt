@@ -1,0 +1,4 @@
+Artificial intelligence is changing the world.
+Artificial intelligence can help people understand language.
+Language processing is an important part of artificial intelligence.
+Python can be used to analyse text and count words.
